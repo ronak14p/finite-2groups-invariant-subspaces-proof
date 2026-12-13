@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "Please cite this version of the proof repository and its accompanying preprint."
+type: software
+title: "Counting invariant subspaces in finite 2-groups"
+authors:
+  - family-names: Patel
+    given-names: Ronak
+    affiliation: Avon Labs
+version: "1.0.0"
+date-released: 2026-12-13
+repository-code: "https://github.com/ronak14p/finite-2groups-invariant-subspaces-proof"
+license:
+  - MIT
+  - CC-BY-4.0
+preferred-citation:
+  type: article
+  title: "Counting invariant subspaces in finite 2-groups"
+  authors:
+    - family-names: Patel
+      given-names: Ronak
+      affiliation: Avon Labs
+  year: 2026
+  version: "1.0.0"
+  url: "https://github.com/ronak14p/finite-2groups-invariant-subspaces-proof/tree/v1.0.0"

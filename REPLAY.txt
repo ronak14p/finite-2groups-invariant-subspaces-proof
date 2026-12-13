@@ -1,0 +1,35 @@
+PASS exact source audit on four scripts
+PASS projection flags, quotient involutions and exact dyadic sums
+PASS diagonal flags, lift maps and binary commutator elimination
+REJECT both | ambient dimension
+REJECT both | paired coordinates
+REJECT both | drop symmetric coordinate
+REJECT both | forbidden dimension
+REJECT both | omit outer involution
+REJECT both | normal ceiling
+REJECT both | erase strict violation
+REJECT both | axis dimension
+REJECT both | nilpotent rank
+REJECT both | flag multiplicity
+REJECT both | lose axis correction
+REJECT both | symmetric rank
+REJECT both | zero-rank exponent
+REJECT both | moment numerator
+REJECT both | moment denominator
+REJECT both | equality deemed feasible
+REJECT both | exception at seven
+REJECT both | exception at nine
+REJECT both | rounded envelope
+REJECT both | missing finite stratum
+REJECT both | dyadic floor
+REJECT both | tail boundary
+REJECT both | parity loss
+REJECT both | missed cap exclusion
+REJECT both | symmetric improvement
+PASS 25 mutations per verifier
+Order exponent, normal budget, elementary rank: 74 21 43
+Moment: 120849092935261369030504780297510919357525449755515787098374521897783 1725436586697640946858688965569256363112777243042596638790631055949824
+Minimum-order strata: 15
+Budgets 6 through 81: 76 witnesses, 6612 strata
+Exceptional cap exclusions: 220
+PASS
